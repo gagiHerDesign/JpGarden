@@ -1,0 +1,477 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8630709064755944440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: /Users/joy/projects/FMOD_JpGarden/JpGarden203/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639327933401748973
+  FileSizes:
+  - Name: Desktop
+    Value: 1322
+  Exists: 1
+--- !u!114 &-7777922216388295839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/Ema
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/Ema
+  Guid:
+    Data1: 2099921714
+    Data2: 1341084021
+    Data3: 754012318
+    Data4: 1598437643
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 61988
+--- !u!114 &-7230701447647773561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/MainPart1
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/MainPart1
+  Guid:
+    Data1: 599738100
+    Data2: 1142530774
+    Data3: 750177186
+    Data4: -715136018
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 8
+  MaxDistance: 100
+  Length: 18640
+--- !u!114 &-5988957646470463400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/Taiko
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/Taiko
+  Guid:
+    Data1: -52995344
+    Data2: 1198740536
+    Data3: 1340286625
+    Data4: 3915179
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 8
+  MaxDistance: 100
+  Length: 40202
+--- !u!114 &-4284465853333115298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/FootstepsStone
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/FootstepsStone
+  Guid:
+    Data1: 2054294916
+    Data2: 1084599513
+    Data3: -654473541
+    Data4: -930135426
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 7896
+--- !u!114 &-2558432903071590772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/Wind
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/Wind
+  Guid:
+    Data1: -501449793
+    Data2: 1179277120
+    Data3: 1463862693
+    Data4: -1876843130
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 147931
+--- !u!114 &-2325201441183752673
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/Music
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/Music
+  Guid:
+    Data1: -1327936231
+    Data2: 1147373268
+    Data3: -538253391
+    Data4: 237427486
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 8
+  MaxDistance: 100
+  Length: 37281
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EventCache
+  EditorBanks:
+  - {fileID: -8630709064755944440}
+  - {fileID: 2585401229970260560}
+  - {fileID: 1958501746028980777}
+  EditorEvents:
+  - {fileID: -2325201441183752673}
+  - {fileID: -7777922216388295839}
+  - {fileID: 2910231161127926120}
+  - {fileID: -4284465853333115298}
+  - {fileID: 2590448565151888647}
+  - {fileID: 5949859026406444951}
+  - {fileID: -2558432903071590772}
+  - {fileID: 7047941154003534775}
+  - {fileID: 3411415689305857412}
+  - {fileID: 5361786702140058072}
+  - {fileID: 1012931229031636903}
+  - {fileID: -5988957646470463400}
+  - {fileID: -7230701447647773561}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: 1958501746028980777}
+  StringsBanks:
+  - {fileID: -8630709064755944440}
+  cacheVersion: 131861
+  cacheTime: 639327933431710087
+  SerializableEventsDict:
+  - key: event:/Garden/Music
+    index: 0
+  - key: event:/Garden/Ema
+    index: 1
+  - key: event:/Garden/Crow
+    index: 2
+  - key: event:/Garden/FootstepsStone
+    index: 3
+  - key: event:/Garden/Water
+    index: 4
+  - key: event:/Garden/ShishiOdoshi
+    index: 5
+  - key: event:/Garden/Wind
+    index: 6
+  - key: event:/Garden/KotoG4
+    index: 7
+  - key: event:/Garden/KotoC4
+    index: 8
+  - key: event:/Garden/Harp
+    index: 9
+  - key: event:/Garden/MainPart2
+    index: 10
+  - key: event:/Garden/Taiko
+    index: 11
+  - key: event:/Garden/MainPart1
+    index: 12
+--- !u!114 &1012931229031636903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/MainPart2
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/MainPart2
+  Guid:
+    Data1: 99390958
+    Data2: 1272876104
+    Data3: -639841403
+    Data4: 1779375322
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 8
+  MaxDistance: 100
+  Length: 18640
+--- !u!114 &1958501746028980777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: /Users/joy/projects/FMOD_JpGarden/JpGarden203/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639327933401742220
+  FileSizes:
+  - Name: Desktop
+    Value: 1074
+  Exists: 1
+--- !u!114 &2585401229970260560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Garden.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: /Users/joy/projects/FMOD_JpGarden/JpGarden203/Build/Desktop/Garden.bank
+  Name: Garden
+  StudioPath: bank:/Garden
+  lastModified: 639327933431710087
+  FileSizes:
+  - Name: Desktop
+    Value: 5831296
+  Exists: 1
+--- !u!114 &2590448565151888647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/Water
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/Water
+  Guid:
+    Data1: -676243557
+    Data2: 1172459002
+    Data3: -716758357
+    Data4: -354179388
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 136368
+--- !u!114 &2910231161127926120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/Crow
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/Crow
+  Guid:
+    Data1: -1450556090
+    Data2: 1199480908
+    Data3: -575787109
+    Data4: 382983761
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 8040
+--- !u!114 &3411415689305857412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/KotoC4
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/KotoC4
+  Guid:
+    Data1: 210315971
+    Data2: 1340464729
+    Data3: 1838722944
+    Data4: -2045084705
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 8
+  MaxDistance: 100
+  Length: 8006
+--- !u!114 &5361786702140058072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/Harp
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/Harp
+  Guid:
+    Data1: -793531669
+    Data2: 1152245107
+    Data3: 1650662571
+    Data4: -1244599556
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 8
+  MaxDistance: 100
+  Length: 18048
+--- !u!114 &5949859026406444951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/ShishiOdoshi
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/ShishiOdoshi
+  Guid:
+    Data1: 987742135
+    Data2: 1297108439
+    Data3: 920033684
+    Data4: 1821572605
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1515
+--- !u!114 &7047941154003534775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Garden/KotoG4
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Garden/KotoG4
+  Guid:
+    Data1: 1127427161
+    Data2: 1141550275
+    Data3: 303407038
+    Data4: 638793258
+  Banks:
+  - {fileID: 2585401229970260560}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 8
+  MaxDistance: 100
+  Length: 8173
